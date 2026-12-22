@@ -42,8 +42,7 @@ Print settings used on the prototype: Prusa MK4S, 0.4 mm nozzle, 0.2 mm layers, 
 
 ![Everything that goes inside: the HermitX board, its NFC antenna, the speaker, the four buttons, the rotary encoder, the battery and its charger.](docs/images/prototype-v4-components.jpg)
 
-3. Flash the firmware straight from your browser, nothing to install: [Flash the firmware](https://theopenmusicbox.com/en/build/flash).
-4. Install the app, add your music and stories, link them to NFC cards.
+3. Install the software: the firmware and the mobile app are both on this page: [Set up your MusicBox](https://theopenmusicbox.com/en/build/flash/).
 
 Everything you need is in the [full build guide](https://theopenmusicbox.com/en/build), BOM and wiring included.
 
